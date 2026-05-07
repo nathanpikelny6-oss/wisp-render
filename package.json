@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "start": "npx wisp-js-server -H 0.0.0.0 -P $PORT"
+  },
+  "dependencies": {
+    "@mercuryworkshop/wisp-js": "latest"
+  }
+}
